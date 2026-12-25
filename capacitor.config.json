@@ -1,0 +1,8 @@
+{
+  "appId": "com.nisha.w52count",
+  "appName": "NISHA 52W COUNT",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
